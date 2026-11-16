@@ -1,0 +1,34 @@
+// Container Size
+$baseWidth: 92%;
+$maxWidth: 900px;
+$z-indexMax: 2147483647;
+$gap: 4%;
+
+// Spaces - vertical gap var
+$margin: (
+  fit: 0,
+  thin: min(3vw, 2em),
+  narrow: min(4vw, 3em),
+  medium: min(6vw, 4em),
+  wide: min(8vw, 6em),
+  expand: min(12vw, 10em)
+);
+
+// elements
+// Needs GoogleFont CSS in <head>
+$lang: 'Zen Kaku Gothic New';
+$langEn: 'Baloo 2';
+
+// Color Palette
+$gray100:    #F4F4F4;
+$gray200:    #EBEBEB;
+$gray300:    #CCCCCC;
+$gray400:    #BABABA;
+$gray500:    #A1A1A1;
+
+// Theme Color
+$docColor:     #1A1A1A;
+$baseColor:    #E4007F;
+$accentColor:  #28396C;
+$bgColor:      #FCF3F6;
+$tertialyColor: #9DD2CB;

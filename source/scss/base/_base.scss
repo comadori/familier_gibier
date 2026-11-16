@@ -1,0 +1,96 @@
+@use 'variables' as *;
+@use '../mixins/fonts' as *;
+
+// 01. BODY
+// ------------------------------------------------------------------------------------
+:root {
+  scroll-behavior: smooth;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body {
+	font-family: $lang, sans-serif;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  color: $docColor;
+  background: white;
+  @include fontsize(paragraph);
+}
+
+
+// 02. HEADLINE , PARAGRAPH
+// ------------------------------------------------------------------------------------
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+[lang='en'] {
+  font-family: $langEn, sans-serif;
+}
+
+h1 {
+  @include fontsize(h1);
+}
+
+h2 {
+  @include fontsize(h2);
+}
+
+h3 {
+  @include fontsize(h3);
+}
+
+h4 {
+  @include fontsize(h4);
+}
+
+h5 {
+  @include fontsize(h5);
+}
+
+h6 {
+  @include fontsize(h6);
+}
+
+p {
+  line-height: 1.8;
+  @include fontsize(paragraph);
+}
+
+// 03. FORM ITEMS
+// ------------------------------------------------------------------------------------
+textarea,
+input[type='text'],
+input[type='search'],
+input[type='tel'],
+input[type='url'],
+input[type='email'],
+input[type='datetime'],
+input[type='date'],
+input[type='month'],
+input[type='week'],
+input[type='time'],
+input[type='datetime-local'],
+input[type='number'],
+input[type='password'],
+input[type='file'] {
+  width: 100%;
+  padding: 0.5em;
+}
+
+textarea {
+  min-height: 10em;
+}
+
+::placeholder {
+  color: $gray100;
+}

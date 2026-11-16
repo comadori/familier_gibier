@@ -1,0 +1,17 @@
+@use 'sass:map';
+@use '../base/variables' as *;
+@use '../mixins/' as *;
+
+.ly_container {
+
+  &.__fitTop {
+    margin-top: map.get($margin, medium);
+  }
+
+  &.__thin {
+    margin: map.get($margin, medium) auto;
+  }
+  @include container(
+    $marginKey: wide
+  );
+}

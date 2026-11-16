@@ -1,0 +1,17 @@
+@use 'sass:map';
+@use '../base/variables' as *;
+@use '../mixins/' as *;
+
+
+// prefix [ly-]
+.ly_wrap {
+  overflow: hidden;
+}
+
+.ly_main {
+  width: 100%;
+}
+
+.ly_gHead {
+  @include container($marginKey: thin);
+}

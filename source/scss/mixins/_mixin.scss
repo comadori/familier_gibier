@@ -1,0 +1,143 @@
+@use 'sass:map';
+@use '../base/variables' as *;
+@use 'mediaquery' as *;
+
+@mixin dropshadow (
+  $color: rgba(0, 0, 0, 0.2)
+){
+  filter: drop-shadow( 0 0 5px $color);
+}
+
+@mixin container (
+  $marginKey: medium,
+  $paddingKey: fit,
+  $width: $baseWidth,
+  $maxWidth: $maxWidth
+){
+  width: min($width, $maxWidth);
+  padding: 0;
+  margin: map.get($margin, $marginKey) auto;
+}
+
+@mixin icon_list (
+  $color: $baseColor
+){
+  & > li {
+    position: relative;
+    padding-left: 1em;
+    margin-bottom: 0.3em;
+    line-height: 1.6;
+
+    &::before {
+      content: '●';
+      position: absolute;
+      top: 1.6em;
+      left: 0;
+      font-size: 0.4em;
+      color: $color;
+      transform: rotate(90deg);
+    }
+  }
+
+  & li li {
+    position: relative;
+    padding-left: 1em;
+
+    & > ul,
+    & > ol {
+      margin-top: 0.5em;
+    }
+  }
+
+  & li:last-of-type {
+    margin-bottom: 0;
+  }
+}
+
+@mixin decimal_list {
+  & > li {
+    margin-bottom: 0.5em;
+    list-style: decimal;
+  }
+
+  & li {
+    position: relative;
+    margin-left: 1.5em;
+
+    &:last-of-type {
+      margin-bottom: 0;
+    }
+
+    & > ul,
+    & > ol {
+      margin-top: 0.5em;
+    }
+  }
+}
+
+@mixin dl_list {
+  display: block;
+  width: 100%;
+
+  @include mq(md) {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  dt,dd {
+    line-height: 1.6;
+    border-bottom: 1px solid $gray100;
+
+    @include mq(md) {
+      padding: 1em 0;
+    }
+  }
+
+  dt {
+    padding: 1em 0 0.5em;
+    width: 100%;
+    font-weight: 500;
+    border-bottom: none;
+
+    @include mq(md) {
+      width: 25%;
+      border-bottom: 1px solid $gray100;
+    }
+  }
+
+  dd {
+    width: 100%;
+    padding-bottom: 1em;
+
+    @include mq(md) {
+      width: 75%;
+      padding-left: 2em;
+    }
+  }
+}
+
+@mixin table {
+  display: block;
+  overflow-x: scroll;
+  white-space: nowrap;
+  border-collapse: collapse;
+  border: 2px solid $gray200;
+  -webkit-overflow-scrolling: touch;
+
+  tbody,
+  thead {
+    display: table;
+    width: 100%;
+  }
+
+  th,td {
+    padding: 1em;
+    border-collapse: collapse;
+    border: 1px solid $gray200;
+  }
+
+  th {
+    text-align: left;
+    background-color: $gray100;
+  }
+}

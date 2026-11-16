@@ -1,0 +1,25 @@
+@use 'sass:map';
+@use '../base/variables' as *;
+@use '../mixins/' as *;
+
+.ut_inlineBlock {
+  display: inline-block;
+}
+
+.ut_block {
+  display: block;
+}
+
+.ut_display_pc {
+  display: none;
+
+  @include mq(md) {
+    display: inherit !important;
+  }
+}
+
+.ut_display_sp {
+  @include mq(md) {
+    display: none !important;
+  }
+}

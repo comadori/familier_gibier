@@ -1,0 +1,139 @@
+@use 'sass:map';
+@use '../base/variables' as *;
+@use '../mixins/' as *;
+
+
+// Decoration
+// ---------------------------------------
+.ut_txt_link {
+  font-weight: 500;
+  color: $docColor;
+  text-decoration: underline;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+.ut_txt_outerLink {
+  display: inline-flex;
+  align-items: center;
+
+  &::after {
+    content: '';
+    flex: 0 0 1em;
+    width: 1.2em;
+    height: 1.2em;
+    background: url('/assets/icons/outerlink.svg') no-repeat;
+    background-size: cover;
+  }
+}
+
+.ut_txt_btn {
+  position: relative;
+  display: inline-flex;
+  gap: 0.3em;
+  align-items: center;
+  font-weight: 500;
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 3px;
+    left: 0;
+    width: 0;
+    height: 8px;
+    line-height: 1;
+    background-color: $baseColor;
+    opacity: 0.3;
+    transition: width .3s;
+  }
+
+  &::after {
+    content: '';
+    flex: 0 0 1em;
+    width: 1em;
+    height: 1em;
+    background: url('/assets/icons/arrowR.svg') no-repeat;
+    background-size: cover;
+  }
+
+  &:hover::before {
+    width: calc(100% - 1.5em);
+  }
+}
+
+.ut_txt_en {
+  font-family: $langEn, sans-serif;
+}
+
+// 01. TEXT COLOR
+// ------------------------------------------------------------------------------------
+$txcolor: (
+  'white'       : white,
+  'black'       : $docColor,
+  'base'        : $baseColor,
+  'accent'      : $accentColor,
+);
+
+@each $key, $param in $txcolor {
+  .ut_txt_#{$key} {
+    color: $param;
+  }
+}
+
+.ut_txt_bold400 {
+  font-weight: 400;
+}
+
+.ut_txt_bold500 {
+  font-weight: 500;
+}
+
+.ut_txt_bold700 {
+  font-weight: 700;
+}
+
+.ut_txt_center {
+  text-align: center;
+}
+
+.ut_txt_left {
+  text-align: left;
+}
+
+.ut_txt_right {
+  text-align: right;
+}
+
+.ut_txt_xxxl {
+  @include fontsize(h3);
+}
+
+.ut_txt_xxl {
+  @include fontsize(h4);
+}
+
+.ut_txt_xl {
+  @include fontsize(h5);
+}
+
+.ut_txt_l {
+  @include fontsize(h6);
+}
+
+.ut_txt_md {
+  @include fontsize(large);
+}
+
+.ut_txt_regular {
+  @include fontsize(paragraph);
+}
+
+.ut_txt_s {
+  @include fontsize(small);
+}
+
+.ut_txt_xs {
+  @include fontsize(x_small);
+}

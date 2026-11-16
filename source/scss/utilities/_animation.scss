@@ -1,0 +1,182 @@
+// 01. COMMON ANIMATION
+// ------------------------------------------------------------------------------------
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes shrink-v {
+  0% {
+    height: 0;
+  }
+
+  50% {
+    height: 100%;
+  }
+
+  100% {
+    height: 0%;
+  }
+}
+
+@keyframes shrink-h {
+  0% {
+    width: 0;
+  }
+
+  50% {
+    width: 100%;
+  }
+
+  100% {
+    width: 0%;
+  }
+}
+
+@keyframes modal_open {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 0;
+  }
+  
+  1% {
+    width: 100%;
+    height: 100vh;
+    opacity: 0;
+  }
+
+  100% {
+    width: 100%;
+    height: 100vh;
+    opacity: 1;
+  }
+}
+
+@keyframes modal_close {
+  0% {
+    width: 100%;
+    height: 100vh;
+    opacity: 1;
+  }
+  
+  99% {
+    width: 100%;
+    height: 100vh;
+    opacity: 0;
+  }
+
+  100% {
+    width: 0;
+    height: 0;
+    opacity: 0;
+  }
+}
+
+
+
+// 02. LOADING
+// ------------------------------------------------------------------------------------
+@keyframes loadingbar {
+  0%, 40%, 100% { 
+    transform: scaleY(0.4);
+  }
+
+  20% { 
+    transform: scaleY(1.0);
+  }
+}
+
+
+
+// 03. SCROLLTOP
+// ------------------------------------------------------------------------------------
+@keyframes scrollTopShow {
+  from {
+    opacity: 0;
+    translate: 0 10vw;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes scrollTopHide {
+  from {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  to {
+    opacity: 0;
+    translate: 0 10vw;
+  }
+}
+
+
+// 04. GNAV MENU ICON
+// ------------------------------------------------------------------------------------
+@keyframes trigger-icon {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    top: 35%;
+    right: 27%;
+    transform: rotate(-90deg);
+  }
+}
+
+@keyframes trigger-line-top {
+  from {
+    top: 10%;
+    opacity: 1;
+  }
+
+  to {
+    top: 45%;
+    opacity: 0;
+  }
+}
+
+@keyframes trigger-line-mid {
+  from {
+    top: 45%;
+    opacity: 1;
+  }
+
+  to {
+    top: 10%;
+    opacity: 0;
+  }
+}
+
+@keyframes trigger-line-btm {
+  from {
+    top: 80%;
+    opacity: 1;
+  }
+
+  to {
+    top: 10%;
+    opacity: 0;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "COMADORI",
+  "short_name": "COMADORI",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/assets/site/icn_appIcon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/site/icn_appIcon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/site/icn_appIcon_maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#ff73b5",
+  "background_color": "#fafafa"
+}

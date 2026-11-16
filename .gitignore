@@ -1,0 +1,10 @@
+package-lock.json
+/node_modules
+/dist
+/fci_session
+/source/entry/ssn_tmp
+_notes
+*.logs
+*.log
+*.css
+*.map

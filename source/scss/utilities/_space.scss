@@ -1,0 +1,41 @@
+@use 'sass:map';
+@use '../base/variables' as *;
+@use '../mixins/' as *;
+
+
+// MARGIN
+// ------------------------------------------------------------------------------------
+$margins:
+  'mt05' 'top' 0.5em,
+  'mt10' 'top' 1em
+;
+
+@each $name, $direction, $size in $margins {
+  .ut_#{$name} {
+    margin-#{$direction}: $size !important;
+  }
+}
+
+.ut_mt_thin {
+  margin-top: map.get($margin, thin);
+}
+
+.ut_mt_narrow {
+  margin-top: map.get($margin, narrow);
+}
+
+.ut_mt_medium {
+  margin-top: map.get($margin, medium);
+}
+
+.ut_mt_wide {
+  margin-top: map.get($margin, wide);
+}
+
+.ut_mt_expand {
+  margin-top: map.get($margin, expand);
+}
+
+.ut_mxauto {
+  margin-inline: auto;
+}

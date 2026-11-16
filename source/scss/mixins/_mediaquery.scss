@@ -1,0 +1,30 @@
+@use 'sass:map';
+
+// sm: 640px / md: 768px / lg: 1024px / xl: 1280px / 2xl: 1536px
+$breakpoints: (
+  'sm': 'screen and (min-width: 640px)',
+  'md': 'screen and (min-width: 768px)',
+  'lg': 'screen and (min-width: 1024px)',
+  'xl': 'screen and (min-width: 1280px)',
+  '2xl': 'screen and (min-width: 1536px)',
+  'hv': '(hover: hover)'
+) !default;
+
+@mixin mq($breakpoint) {
+  & {
+    @media #{map.get($breakpoints, $breakpoint)} {
+      @content;
+    }
+  }
+}
+
+// 複数指定の場合のループ処理
+@mixin mq_multi($breakpoints...) {
+  & {
+    @each $breakpoint in $breakpoints {
+      @include mq($breakpoint) {
+        @content;
+      }
+    }
+  }
+}

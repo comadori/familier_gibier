@@ -1,0 +1,19 @@
+{
+  "problems.decorations.enabled": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/node_modules": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  },
+  "css.validate": false,
+  "scss.validate": false,
+  "html.validate": true,
+  "html.validate.lang": "ja",
+  "html.validate.scripts": false,
+  "html.validate.styles": false,
+  "editor.codeLens": false,
+  "editor.formatOnSave": false
+}
